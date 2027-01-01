@@ -1,0 +1,34 @@
+2027/01/01 09:52:10 INFO mlflow.utils.conda: Conda environment mlflow-080722a215674bdadc730afd89129421fad79d98 already exists.
+2027/01/01 09:52:10 INFO mlflow.projects.utils: === Created directory /tmp/tmphspp6e3e for downloading remote URIs passed to arguments of type 'path' ===
+2027/01/01 09:52:10 INFO mlflow.projects.backend.local: === Running command 'source /home/jerep/miniconda3/bin/../etc/profile.d/conda.sh && conda activate mlflow-080722a215674bdadc730afd89129421fad79d98 1>&2 && python main.py main.steps=\'data_check\' $(echo '')' in run with ID '4f7340eb00da4a1296da2db69bfd9ca1' === 
+2027/01/01 09:52:13 INFO mlflow.utils.conda: Conda environment mlflow-0d015cc79fe48b2162e3fd203cfbc1f9b358703a already exists.
+2027/01/01 09:52:13 INFO mlflow.projects.utils: === Created directory /tmp/tmp4hgomg9f for downloading remote URIs passed to arguments of type 'path' ===
+2027/01/01 09:52:13 INFO mlflow.projects.backend.local: === Running command 'source /home/jerep/miniconda3/bin/../etc/profile.d/conda.sh && conda activate mlflow-0d015cc79fe48b2162e3fd203cfbc1f9b358703a 1>&2 && pytest . -vv --csv clean_sample.csv:latest --ref clean_sample.csv:reference --kl_threshold 0.2 --min_price 10 --max_price 350' in run with ID '19b2914401024552bc3fbf5de60e6eeb' === 
+============================= test session starts ==============================
+platform linux -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- /home/jerep/miniconda3/envs/mlflow-0d015cc79fe48b2162e3fd203cfbc1f9b358703a/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/jeret/Documents/WGU/Udacity/MachineLearningDevOps/projects/Project-Build-an-ML-Pipeline-Starter/src/data_check
+plugins: anyio-4.17.0, platformdirs-4.16.0
+collecting ... collected 6 items
+
+test_data.py::test_column_names PASSED                                   [ 16%]
+test_data.py::test_neighborhood_names PASSED                             [ 33%]
+test_data.py::test_proper_boundaries PASSED                              [ 50%]
+test_data.py::test_similar_neigh_distrib PASSED                          [ 66%]
+test_data.py::test_row_count PASSED                                      [ 83%]
+test_data.py::test_price_range PASSED                                    [100%]
+
+=============================== warnings summary ===============================
+test_data.py::test_column_names
+test_data.py::test_column_names
+test_data.py::test_column_names
+test_data.py::test_column_names
+test_data.py::test_column_names
+test_data.py::test_column_names
+  /home/jerep/miniconda3/envs/mlflow-0d015cc79fe48b2162e3fd203cfbc1f9b358703a/lib/python3.13/site-packages/wandb/analytics/sentry.py:268: DeprecationWarning: Read the `app_url` setting from the appropriate Settings object.
+    app_url = wandb.util.app_url(tags["base_url"])  # type: ignore[index]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 6 passed, 6 warnings in 5.60s =========================
+2027/01/01 09:52:22 INFO mlflow.projects: === Run (ID '19b2914401024552bc3fbf5de60e6eeb') succeeded ===
+2027/01/01 09:52:22 INFO mlflow.projects: === Run (ID '4f7340eb00da4a1296da2db69bfd9ca1') succeeded ===

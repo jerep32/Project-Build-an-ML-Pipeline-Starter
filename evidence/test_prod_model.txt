@@ -1,0 +1,25 @@
+2027/01/01 09:52:25 INFO mlflow.utils.conda: Conda environment mlflow-080722a215674bdadc730afd89129421fad79d98 already exists.
+2027/01/01 09:52:25 INFO mlflow.projects.utils: === Created directory /tmp/tmp0bhbgnbw for downloading remote URIs passed to arguments of type 'path' ===
+2027/01/01 09:52:25 INFO mlflow.projects.backend.local: === Running command 'source /home/jerep/miniconda3/bin/../etc/profile.d/conda.sh && conda activate mlflow-080722a215674bdadc730afd89129421fad79d98 1>&2 && python main.py main.steps=\'test_regression_model\' $(echo '')' in run with ID '9121d40333fd4b9497b6d928a386594d' === 
+2027/01/01 09:52:28 INFO mlflow.utils.conda: Conda environment mlflow-41af89fceb27191e3933fd0901b007b384ddc542 already exists.
+2027/01/01 09:52:28 INFO mlflow.projects.utils: === Created directory /tmp/tmpkiuuezyd for downloading remote URIs passed to arguments of type 'path' ===
+2027/01/01 09:52:28 INFO mlflow.projects.backend.local: === Running command 'source /home/jerep/miniconda3/bin/../etc/profile.d/conda.sh && conda activate mlflow-41af89fceb27191e3933fd0901b007b384ddc542 1>&2 && python run.py  --mlflow_model random_forest_export:prod --test_dataset test_data.csv:latest' in run with ID 'c22218aea01f457cb41de1c3be9e84f3' === 
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /home/jerep/.netrc.
+wandb: Currently logged in as: jerep32 (jerep32-udacity) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.24.0
+wandb: Run data is saved locally in /mnt/c/Users/jeret/Documents/WGU/Udacity/MachineLearningDevOps/projects/Project-Build-an-ML-Pipeline-Starter/components/test_regression_model/wandb/run-20270101_095230-177yfmp7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run wise-glitter-31
+wandb: ⭐️ View project at https://wandb.ai/jerep32-udacity/nyc_airbnb
+wandb: 🚀 View run at https://wandb.ai/jerep32-udacity/nyc_airbnb/runs/177yfmp7
+2027-01-01 09:52:31,521 Downloading artifacts
+wandb: \ 1 of 7 files downloaded...wandb:   7 of 7 files downloaded.  
+2027-01-01 09:52:33,552 Loading model and performing inference on test set
+2027-01-01 09:52:33,957 Scoring
+2027-01-01 09:52:34,021 Score: 0.573503677879659
+2027-01-01 09:52:34,022 MAE: 33.63336015892458
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mwise-glitter-31[0m at: [34mhttps://wandb.ai/jerep32-udacity/nyc_airbnb/runs/177yfmp7[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20270101_095230-177yfmp7/logs[0m
+2027/01/01 09:52:35 INFO mlflow.projects: === Run (ID 'c22218aea01f457cb41de1c3be9e84f3') succeeded ===
+2027/01/01 09:52:35 INFO mlflow.projects: === Run (ID '9121d40333fd4b9497b6d928a386594d') succeeded ===

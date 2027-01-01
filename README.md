@@ -190,3 +190,22 @@ Please, make sure all steps are using **the same** python version and that you h
 - Tune more settings, such as `max_features` and `max_tfidf_features`. Changing tree depth and count barely affected the error.
 - Compare the random forest with other models, such as gradient boosting.
 - Engineer more features, such as distance to central Manhattan.
+
+## Evidence for review
+
+- Releases: https://github.com/jerep32/Project-Build-an-ML-Pipeline-Starter/releases
+- [Release 1.0.0 failing on sample2.csv](evidence/release_1.0.0_fails.txt)
+- [Release 1.0.2 succeeding on sample2.csv](evidence/release_1.0.2_succeeds.txt)
+- [Data checks](evidence/data_check.txt)
+- [Production model test](evidence/test_prod_model.txt)
+
+### Hyperparameter search (Hydra multirun)
+
+    mlflow run . -P steps=train_random_forest -P hydra_options="modeling.random_forest.max_depth=10,50 modeling.random_forest.n_estimators=100,200 -m"
+
+| W&B run | max_depth | n_estimators | Validation MAE |
+|---|---|---|---|
+| youthful-mountain-9 | 10 | 100 | 34.43 |
+| noble-frost-10 | 10 | 200 | 34.40 |
+| iconic-flower-11 | 50 | 100 | 34.20 |
+| jumping-plasma-12 | 50 | 200 | 34.18 |

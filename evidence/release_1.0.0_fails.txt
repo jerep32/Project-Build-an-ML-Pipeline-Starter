@@ -1,0 +1,111 @@
+2027/01/01 09:44:09 INFO mlflow.projects.utils: === Fetching project from https://github.com/jerep32/Project-Build-an-ML-Pipeline-Starter.git into /tmp/tmp_p1pjiyn ===
+2027/01/01 09:44:13 INFO mlflow.utils.conda: Conda environment mlflow-080722a215674bdadc730afd89129421fad79d98 already exists.
+2027/01/01 09:44:13 INFO mlflow.projects.utils: === Created directory /tmp/tmpdo4l0x8e for downloading remote URIs passed to arguments of type 'path' ===
+2027/01/01 09:44:13 INFO mlflow.projects.backend.local: === Running command 'source /home/jerep/miniconda3/bin/../etc/profile.d/conda.sh && conda activate mlflow-080722a215674bdadc730afd89129421fad79d98 1>&2 && python main.py main.steps=\'all\' $(echo 'etl.sample='"'"'sample2.csv'"'"'')' in run with ID 'a74ff29f8e3747e3b98719e9f76b0ee7' === 
+2027/01/01 09:44:17 INFO mlflow.utils.conda: Conda environment mlflow-59a94ada01845044308f5b892475475de6cf2209 already exists.
+2027/01/01 09:44:17 INFO mlflow.projects.utils: === Created directory /tmp/tmpfo24jh5_ for downloading remote URIs passed to arguments of type 'path' ===
+2027/01/01 09:44:17 INFO mlflow.projects.backend.local: === Running command 'source /home/jerep/miniconda3/bin/../etc/profile.d/conda.sh && conda activate mlflow-59a94ada01845044308f5b892475475de6cf2209 1>&2 && python run.py sample2.csv sample.csv raw_data 'Raw file as downloaded'' in run with ID 'd0801411a62e444ba1436c04d22fbbc8' === 
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /home/jerep/.netrc.
+wandb: Currently logged in as: jerep32 (jerep32-udacity) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.24.0
+wandb: Run data is saved locally in /tmp/tmp_p1pjiyn/components/get_data/wandb/run-20270101_094419-prea2rk6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run earthy-serenity-22
+wandb: ⭐️ View project at https://wandb.ai/jerep32-udacity/nyc_airbnb
+wandb: 🚀 View run at https://wandb.ai/jerep32-udacity/nyc_airbnb/runs/prea2rk6
+2027-01-01 09:44:20,715 Returning sample sample2.csv
+2027-01-01 09:44:20,715 Uploading sample.csv to Weights & Biases
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mearthy-serenity-22[0m at: [34mhttps://wandb.ai/jerep32-udacity/nyc_airbnb/runs/prea2rk6[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20270101_094419-prea2rk6/logs[0m
+2027/01/01 09:44:22 INFO mlflow.projects: === Run (ID 'd0801411a62e444ba1436c04d22fbbc8') succeeded ===
+2027/01/01 09:44:25 INFO mlflow.utils.conda: Conda environment mlflow-56f8dae1b3efe5eeab5800a53cf12616c2c4b11e already exists.
+2027/01/01 09:44:25 INFO mlflow.projects.utils: === Created directory /tmp/tmp_ez8jpz8 for downloading remote URIs passed to arguments of type 'path' ===
+2027/01/01 09:44:25 INFO mlflow.projects.backend.local: === Running command 'source /home/jerep/miniconda3/bin/../etc/profile.d/conda.sh && conda activate mlflow-56f8dae1b3efe5eeab5800a53cf12616c2c4b11e 1>&2 && python run.py  --input_artifact sample.csv:latest  --output_artifact clean_sample.csv  --output_type clean_sample  --output_description 'Data with price outliers removed'  --min_price 10  --max_price 350 ' in run with ID '142eaca97d664974a37ec363e8f41ce5' === 
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /home/jerep/.netrc.
+wandb: Currently logged in as: jerep32 (jerep32-udacity) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.24.0
+wandb: Run data is saved locally in /tmp/tmp_p1pjiyn/src/basic_cleaning/wandb/run-20270101_094426-tepdf39x
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run absurd-wood-23
+wandb: ⭐️ View project at https://wandb.ai/jerep32-udacity/nyc_airbnb
+wandb: 🚀 View run at https://wandb.ai/jerep32-udacity/nyc_airbnb/runs/tepdf39x
+wandb: wandb.init() called while a run is active and reinit is set to 'default', so returning the previous run.
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mabsurd-wood-23[0m at: [34mhttps://wandb.ai/jerep32-udacity/nyc_airbnb/runs/tepdf39x[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20270101_094426-tepdf39x/logs[0m
+2027/01/01 09:44:30 INFO mlflow.projects: === Run (ID '142eaca97d664974a37ec363e8f41ce5') succeeded ===
+2027/01/01 09:44:32 INFO mlflow.utils.conda: Conda environment mlflow-0d015cc79fe48b2162e3fd203cfbc1f9b358703a already exists.
+2027/01/01 09:44:32 INFO mlflow.projects.utils: === Created directory /tmp/tmpeawy33pk for downloading remote URIs passed to arguments of type 'path' ===
+2027/01/01 09:44:32 INFO mlflow.projects.backend.local: === Running command 'source /home/jerep/miniconda3/bin/../etc/profile.d/conda.sh && conda activate mlflow-0d015cc79fe48b2162e3fd203cfbc1f9b358703a 1>&2 && pytest . -vv --csv clean_sample.csv:latest --ref clean_sample.csv:reference --kl_threshold 0.2 --min_price 10 --max_price 350' in run with ID '79df2493b41e4e1aadbcbf8e5148bb67' === 
+============================= test session starts ==============================
+platform linux -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- /home/jerep/miniconda3/envs/mlflow-0d015cc79fe48b2162e3fd203cfbc1f9b358703a/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /tmp/tmp_p1pjiyn/src/data_check
+plugins: anyio-4.17.0, platformdirs-4.16.0
+collecting ... collected 6 items
+
+test_data.py::test_column_names PASSED                                   [ 16%]
+test_data.py::test_neighborhood_names PASSED                             [ 33%]
+test_data.py::test_proper_boundaries FAILED                              [ 50%]
+test_data.py::test_similar_neigh_distrib PASSED                          [ 66%]
+test_data.py::test_row_count PASSED                                      [ 83%]
+test_data.py::test_price_range PASSED                                    [100%]
+
+=================================== FAILURES ===================================
+____________________________ test_proper_boundaries ____________________________
+
+data =              id  ... availability_365
+0          2539  ...              365
+1          2595  ...              355
+2   ...              27
+46426  36485609  ...                2
+46427  36487245  ...               23
+
+[46428 rows x 16 columns]
+
+    def test_proper_boundaries(data: pd.DataFrame):
+        """
+        Test proper longitude and latitude boundaries for properties in and around NYC
+        """
+        idx = data['longitude'].between(-74.25, -73.50) & data['latitude'].between(40.5, 41.2)
+    
+>       assert np.sum(~idx) == 0
+E       assert np.int64(1) == 0
+E        +  where np.int64(1) = <function sum at 0x79e4933b40b0>(~0        True\n1        True\n2        True\n3        True\n4        True\n         ... \n46423    True\n46424    True\n46425    True\n46426    True\n46427    True\nLength: 46428, dtype: bool)
+E        +    where <function sum at 0x79e4933b40b0> = np.sum
+
+test_data.py:57: AssertionError
+=============================== warnings summary ===============================
+test_data.py::test_column_names
+test_data.py::test_column_names
+test_data.py::test_column_names
+test_data.py::test_column_names
+test_data.py::test_column_names
+test_data.py::test_column_names
+  /home/jerep/miniconda3/envs/mlflow-0d015cc79fe48b2162e3fd203cfbc1f9b358703a/lib/python3.13/site-packages/wandb/analytics/sentry.py:268: DeprecationWarning: Read the `app_url` setting from the appropriate Settings object.
+    app_url = wandb.util.app_url(tags["base_url"])  # type: ignore[index]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED test_data.py::test_proper_boundaries - assert np.int64(1) == 0
+ +  where np.int64(1) = <function sum at 0x79e4933b40b0>(~0        True\n1        True\n2        True\n3        True\n4        True\n         ... \n46423    True\n46424    True\n46425    True\n46426    True\n46427    True\nLength: 46428, dtype: bool)
+ +    where <function sum at 0x79e4933b40b0> = np.sum
+=================== 1 failed, 5 passed, 6 warnings in 4.05s ====================
+Error executing job with overrides: ["main.steps='all'", "etl.sample='sample2.csv'"]
+Traceback (most recent call last):
+  File "/tmp/tmp_p1pjiyn/main.py", line 66, in go
+    _ = mlflow.run(
+        os.path.join(hydra.utils.get_original_cwd(), "src", "data_check"),
+    ...<8 lines>...
+        },
+    )
+  File "/home/jerep/miniconda3/envs/mlflow-080722a215674bdadc730afd89129421fad79d98/lib/python3.13/site-packages/mlflow/projects/__init__.py", line 375, in run
+    _wait_for(submitted_run_obj)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/jerep/miniconda3/envs/mlflow-080722a215674bdadc730afd89129421fad79d98/lib/python3.13/site-packages/mlflow/projects/__init__.py", line 392, in _wait_for
+    raise ExecutionException(f"Run (ID '{run_id}') failed")
+mlflow.exceptions.ExecutionException: Run (ID '79df2493b41e4e1aadbcbf8e5148bb67') failed
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.
+2027/01/01 09:44:40 ERROR mlflow.cli: === Run (ID 'a74ff29f8e3747e3b98719e9f76b0ee7') failed ===
