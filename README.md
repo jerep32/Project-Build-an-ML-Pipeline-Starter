@@ -192,6 +192,7 @@ Please, make sure all steps are using **the same** python version and that you h
 - Tune more settings, such as `max_features` and `max_tfidf_features`. Changing tree depth and count barely affected the error.
 - Compare the random forest with other models, such as gradient boosting.
 - Engineer more features, such as distance to central Manhattan.
+- Testing Git
 
 ## Evidence for review
 
